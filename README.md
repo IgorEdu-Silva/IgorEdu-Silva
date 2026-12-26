@@ -6,9 +6,9 @@
 
 ### ⚙️ GitHub Analytics
 
-<img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=IgorEdu-Silva&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact" alt="Top Languages"/>
+<img align="center" src="./profile/top-langs.svg" alt="Top Languages"/>
 <br><br>
-<img align="center" src="https://github-readme-stats.vercel.app/api?username=IgorEdu-Silva&theme=dark&hide_border=false&include_all_commits=true" alt="Github Stats"/>
+<img align="center" src="./profile/stats.svg" alt="Github Stats"/>
 <br><br>
 <img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=IgorEdu-Silva&theme=dark&hide_border=false" alt="Github Streak"/>
 
@@ -23,22 +23,9 @@
   >
     <img
       width="800"
-      src="https://github-profile-trophy.vercel.app/?username=IgorEdu-Silva&column=8&theme=darkhub&no-frame=true&no-bg=true"
+      src="./profile/trophy.svg"
     />
   </a>
-</p>
-
----
-
-<div align="center">
-  <h3><b>📍 Profile Visitor Count</b></h3>
-</div>
-
-<p align="center">
-  <img
-    src="https://profile-counter.glitch.me/IgorEdu-Silva/count.svg"
-    alt="Número de visitantes no perfil"
-  />
 </p>
 
 <img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=ff91a4&height=120&section=footer"/>
