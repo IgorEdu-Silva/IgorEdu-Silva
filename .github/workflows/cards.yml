@@ -1,0 +1,65 @@
+name: Update README Cards
+
+on:
+  schedule:
+    - cron: "17 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Generate top languages card
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: top-langs
+          options: username=IgorEdu-Silva&theme=dark&layout=compact
+          path: profile/top-langs.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: "true"
+
+      - name: Generate stats card
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: stats
+          options: username=IgorEdu-Silva&theme=dark&include_all_commits=true
+          path: profile/stats.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: "true"
+
+      - name: Download trophy generator
+        uses: actions/checkout@v4
+        with:
+          repository: ryo-ma/github-profile-trophy
+          ref: 43736b50a82fca73c8df1c81abb40aa03519975c
+          path: trophy-generator
+          persist-credentials: false
+
+      - uses: denoland/setup-deno@v2
+        with:
+          deno-version: v2.x
+
+      - name: Generate trophy card
+        working-directory: trophy-generator
+        env:
+          GITHUB_TOKEN1: ${{ secrets.GITHUB_TOKEN }}
+          PORT: "8080"
+        run: |
+          deno run -A main.ts &
+          curl --silent --show-error --fail --retry 20 --retry-delay 2 --retry-all-errors \
+            --output ../profile/trophy.svg \
+            "http://localhost:8080/?username=IgorEdu-Silva&column=8&theme=darkhub&no-frame=true&no-bg=true"
+          grep -q "<svg" ../profile/trophy.svg
+
+      - name: Commit cards
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add profile
+          git diff --cached --quiet || git commit -m "Update README cards"
+          git push
