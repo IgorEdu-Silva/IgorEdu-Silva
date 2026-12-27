@@ -6,9 +6,9 @@
 
 ### ⚙️ GitHub Analytics
 
-<img align="center" src="./profile/top-langs.svg" alt="Top Languages"/>
+<img align="center" src="https://raw.githubusercontent.com/IgorEdu-Silva/IgorEdu-Silva/cards/profile/top-langs.svg" alt="Top Languages"/>
 <br><br>
-<img align="center" src="./profile/stats.svg" alt="Github Stats"/>
+<img align="center" src="https://raw.githubusercontent.com/IgorEdu-Silva/IgorEdu-Silva/cards/profile/stats.svg" alt="Github Stats"/>
 <br><br>
 <img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=IgorEdu-Silva&theme=dark&hide_border=false" alt="Github Streak"/>
 
@@ -23,7 +23,7 @@
   >
     <img
       width="800"
-      src="./profile/trophy.svg"
+      src="https://raw.githubusercontent.com/IgorEdu-Silva/IgorEdu-Silva/cards/profile/trophy.svg"
     />
   </a>
 </p>
